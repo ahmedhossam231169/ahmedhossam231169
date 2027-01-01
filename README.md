@@ -14,7 +14,7 @@ I build Arabic-first interfaces, RTL included. The pinned repos below are the on
 
 <p align="center">
   <a href="mailto:ah7428839@gmail.com"><img src="https://img.shields.io/badge/Email-ah7428839%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/ahmed-hossam-843391366"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Hossam-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ahmedhossam-dev"><img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Hossam-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://ahmed-h-portofolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ahmed--h--portofolio.vercel.app-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
 </p>
 
